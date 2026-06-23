@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Color Box Greeting</title>
+
+</head>
+
+<body>
+
+    <h1 id="greeting">Hello</h1>
+
+    <div class="container">
+
+        <div class="box" onclick="changeColor(this,'red')">
+            Red
+        </div>
+
+        <div class="box" onclick="changeColor(this,'blue')">
+            Blue
+        </div>
+
+        <div class="box" onclick="changeColor(this,'green')">
+            Green
+        </div>
+
+        <div class="box" onclick="changeColor(this,'yellow')">
+            Yellow
+        </div>
+
+    </div>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <button onclick="greetUser()">
+        Greet
+    </button>
+
+</body>
+</html>
